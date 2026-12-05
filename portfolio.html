@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunil — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="brand">sunil</div>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="terminal">
+    <div class="term-bar">
+      <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="term-title">sunil@portfolio — zsh</span>
+    </div>
+    <div class="term-body">
+      <p class="term-line"><span class="prompt">$</span><span class="out">who am i</span></p>
+      <p id="typedOut" class="mono"></p>
+    </div>
+  </div>
+
+  <div class="role-tags">
+    <span class="tag">BCA Student</span>
+    <span class="tag">Full-Stack Dev</span>
+    <span class="tag">Backend &amp; API Design</span>
+    <span class="tag">AI Agents</span>
+    <span class="tag">App Security</span>
+  </div>
+</div>
+
+<section id="about" class="about">
+  <div class="section-head">
+    <span class="section-num">01</span>
+    <h2>about</h2>
+    <div class="section-rule"></div>
+  </div>
+  <p>I'm <strong>Sunil</strong>, a BCA student building toward full-stack and backend engineering — currently working across <strong>Java, JavaScript, Node.js, MongoDB, and PostgreSQL</strong>, with coursework covering web development, computer architecture, and data structures alongside it.</p>
+  <p>Longer term, I'm pointed at <strong>backend systems and API design</strong>, <strong>AI agent development</strong>, and <strong>application security</strong> — the projects below are where I'm putting that in practice.</p>
+</section>
+
+<section id="skills">
+  <div class="section-head">
+    <span class="section-num">02</span>
+    <h2>skills</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="stack">
+    <div class="stack-row">
+      <span class="stack-cat">languages</span>
+      <span class="stack-items"><b>Java</b>, <b>JavaScript</b>, <b>Python</b>, <b>C++</b>, <b>C</b>, <b></b></span>
+    </div>
+    <div class="stack-row">
+      <span class="stack-cat">backend</span>
+      <span class="stack-items"><b>Node.js</b>, REST APIs, PHP (coursework), AJAX</span>
+    </div>
+    <div class="stack-row">
+      <span class="stack-cat">data</span>
+      <span class="stack-items"><b>MongoDB</b>, <b>PostgreSQL</b></span>
+    </div>
+    <div class="stack-row">
+      <span class="stack-cat">web</span>
+      <span class="stack-items">HTML/CSS, jQuery, XML, ECMAScript</span>
+    </div>
+    <div class="stack-row">
+      <span class="stack-cat">foundations</span>
+      <span class="stack-items">Data &amp; File Structures, Computer System Architecture, Digital Logic Design</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-head">
+    <span class="section-num">03</span>
+    <h2>projects</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="projects-list">
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-name">RentEase</span>
+        <span class="project-status status-planning">design / planning</span>
+      </div>
+      <p class="project-desc">A full-stack rental platform aimed at students and working professionals, currently in the architecture and planning phase.</p>
+      <div class="project-stack">
+        <span class="chip">Node.js</span><span class="chip">PostgreSQL</span><span class="chip">system design</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-name">Fitness Tracker app</span>
+        <span class="project-status status-active">in development</span>
+      </div>
+      <p class="project-desc">A local-first fitness tracking app with workout logging, an XP/ranking progression system, streaks, and community features.</p>
+      <div class="project-stack">
+        <span class="chip">local-first</span><span class="chip">MongoDB</span><span class="chip">JavaScript</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-name">Spotify clone</span>
+        <span class="project-status status-shipped">built</span>
+      </div>
+      <p class="project-desc">A music player web app with an album-based UI — dynamic album loading, search, playlist display, and full playback controls.</p>
+      <div class="project-stack">
+        <span class="chip">JavaScript</span><span class="chip">HTML/CSS</span><span class="chip">DOM</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-name">Telegram Utility Bot</span>
+        <span class="project-status status-shipped">built</span>
+      </div>
+      <p class="project-desc">A Telegram bot handling PDF/image data extraction, Excel template workflows, and conversational interaction flows.</p>
+      <div class="project-stack">
+        <span class="chip">Node.js</span><span class="chip">Telegram API</span><span class="chip">automation</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="foundation">
+  <div class="section-head">
+    <span class="section-num">04</span>
+    <h2>coursework</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="foundation-grid">
+    <div class="foundation-item"><b>Digital Logic Design</b> — combinational &amp; sequential circuits</div>
+    <div class="foundation-item"><b>Data &amp; File Structures</b> — core CS fundamentals</div>
+    <div class="foundation-item"><b>Web Development</b> — XML, AJAX, jQuery, Node.js, PHP</div>
+    <div class="foundation-item"><b>Computer System Architecture</b> — CPU organization, memory hierarchy</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-head">
+    <span class="section-num">05</span>
+    <h2>contact</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="contact-card">
+    <p>Open to internships, collaborations, and interesting backend / AI-agent problems.</p>
+    <div class="contact-links">
+      <a class="btn primary" href="mailto:your.email@example.com">Email me</a>
+      <a class="btn" href="https://github.com/syntaxsorcerer7232" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/sunil-singh-b9a4a1351?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>built by sunil — last deployed <span id="year"></span></footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
